@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website SMP Negeri 2 Jaten</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+<header class="bg-blue-700 text-white p-4 shadow-lg rounded-b-lg">
+    <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+        <div>
+            <h1 class="text-3xl font-bold">SMP Negeri 2 Jaten</h1>
+        </div>
+        <div class="mt-4 md:mt-0 flex items-center space-x-4">
+            <div class="text-right">
+                <p class="text-lg">SMP Negeri 2 Jaten,</p>
+                <p class="text-lg">Jl. Candi, Dk. Candi, Desa Sroyo.Kec. Jaten, Karanganyar</p>
+            </div>
+            <div>
+                <img src="smp2.jpg" alt="Logo SMP" class="w-20 h-20 md:w-24 md:h-24 rounded-full object-cover border-2 border-white shadow-md">
+            </div>
+        </div>
+    </div>
+</header>
+
+    <nav class="bg-blue-600 shadow-md rounded-lg mx-4 md:mx-auto mt-4 max-w-6xl">
+        <ul class="flex flex-wrap justify-center p-2">
+            <li><a href="#" class="nav-item active" data-target="beranda">Beranda</a></li>
+            <li><a href="#" class="nav-item" data-target="profil">Profil</a></li>
+            <li><a href="#" class="nav-item" data-target="guru">Guru</a></li>
+            <li><a href="#" class="nav-item" data-target="siswa">Siswa</a></li>
+            <li><a href="#" class="nav-item" data-target="informasi">Informasi</a></li>
+            <li><a href="#" class="nav-item" data-target="kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <main class="container mx-auto p-4 mt-6 bg-white shadow-lg rounded-lg">
+        <section id="beranda" class="tab-content active p-6">
+            <h2 class="text-2xl font-semibold mb-4 text-blue-700">Selamat Datang di Website SMP Negeri 2 Jaten!</h2>
+            <p class="mb-4">Kami berkomitmen untuk menyediakan pendidikan terbaik bagi siswa-siswi kami, menciptakan lingkungan belajar yang positif dan berprestasi.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-blue-50 p-4 rounded-lg shadow-md">
+                    <h3 class="font-bold text-xl mb-2 text-blue-600">Visi Kami</h3>
+                    <p>Mewujudkan siswa yang beriman, berakhlak mulia, berprestasi, dan berwawasan lingkungan.</p>
+                </div>
+                <div class="bg-blue-50 p-4 rounded-lg shadow-md">
+                    <h3 class="font-bold text-xl mb-2 text-blue-600">Misi Kami</h3>
+                    <p>Menyelenggarakan pendidikan yang profesional dan berkualitas untuk membentuk generasi unggul.</p>
+                </div>
+                <div class="bg-blue-50 p-4 rounded-lg shadow-md">
+                    <h3 class="font-bold text-xl mb-2 text-blue-600">Berita Terbaru</h3>
+                    <p>Pendaftaran siswa baru tahun ajaran 2025/2026 telah dibuka! Informasi lebih lanjut di bagian Informasi.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="profil" class="tab-content p-6">
+            <h2 class="text-2xl font-semibold mb-4 text-blue-700">Profil Sekolah</h2>
+            <p class="mb-4">SMP Negeri 2 Jaten (NPSN 20312125) merupakan sekolah negeri yang berlokasi di Jalan Raya Solo–Sragen Km. 9, Dusun Grumbul Sawit, Desa Sroyo, Kecamatan Jaten, Kabupaten Karanganyar, Jawa Tengah, dengan kode pos 57771. Sekolah ini berada di bawah naungan pemerintah daerah dan menyelenggarakan proses belajar mengajar pada pagi hari selama enam hari dalam seminggu.SMP Negeri 2 Jaten didirikan pada tanggal 22 November 1985 berdasarkan Surat Keputusan Nomor 0594/0/1985. Pada awalnya, kegiatan belajar mengajar berlangsung di bangunan SD Jetis I selama kurang lebih delapan bulan, sebelum akhirnya pindah ke gedung permanen di Grumbul Sawit pada Februari 1986. Sekolah ini berdiri di atas lahan seluas sekitar 20.000 m² dengan fasilitas yang lengkap seperti ruang kelas, laboratorium, perpustakaan, dan ruang serbaguna..</p>
+            <h3 class="text-xl font-semibold mb-2 text-blue-600">Fasilitas</h3>
+            <ul class="list-disc list-inside mb-4">
+                <li>Ruang kelas ber-AC</li>
+                <li>Laboratorium IPA & Komputer</li>
+                <li>Perpustakaan lengkap</li>
+                <li>Lapangan olahraga multifungsi</li>
+                <li>Kantin bersih dan sehat</li>
+            </ul>
+            <h3 class="text-xl font-semibold mb-2 text-blue-600">Akreditasi</h3>
+            <p>Terakreditasi "A" oleh BAN-S/M.</p>
+        </section>
+
+        <section id="guru" class="tab-content p-6">
+            <h2 class="text-2xl font-semibold mb-4 text-blue-700">Daftar Guru Pengajar</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-blue-50 p-4 rounded-lg shadow-md flex items-center">
+                    <img src="https://placehold.co/60x60/ADD8E6/000000?text=GP1" class="w-16 h-16 rounded-full mr-4 object-cover">
+                    <div>
+                        <h3 class="font-bold text-xl text-blue-600">Guru Matematika</h3>
+                        <p class="text-gray-600">Bapak Endang</p>
+                    </div>
+                </div>
+                <div class="bg-blue-50 p-4 rounded-lg shadow-md flex items-center">
+                    <img src="https://placehold.co/60x60/ADD8E6/000000?text=GP2" class="w-16 h-16 rounded-full mr-4 object-cover">
+                    <div>
+                        <h3 class="font-bold text-xl text-blue-600">Guru Bahasa Indonesia</h3>
+                        <p class="text-gray-600">Ibu Ani</p>
+                    </div>
+                </div>
+                <div class="bg-blue-50 p-4 rounded-lg shadow-md flex items-center">
+                    <img src="https://placehold.co/60x60/ADD8E6/000000?text=GP3" class="w-16 h-16 rounded-full mr-4 object-cover">
+                    <div>
+                        <h3 class="font-bold text-xl text-blue-600">Guru IPA</h3>
+                        <p class="text-gray-600">Bapak Sri Yono</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="siswa" class="tab-content p-6">
+            <ul class="list-disc list-inside">
+                <p class="mb-4">Jumlah siswa di SMP Negeri 2 Jaten saat ini diperkirakan berada di kisaran 650 hingga 670 orang. Berdasarkan data dari situs Daftarsekolah.net per Juli 2025, jumlah total siswa mencapai 667 orang, yang terdiri dari 312 siswa laki-laki dan 355 siswa perempuan. Sementara itu, data dari Pusat Data dan Teknologi Informasi (Pusdatin) Kemendikbudristek menunjukkan angka yang tidak jauh berbeda, yakni sekitar 650 siswa per Juni 2025. Dengan jumlah tersebut, SMP Negeri 2 Jaten termasuk sekolah menengah pertama yang cukup besar di wilayah Kabupaten Karanganyar, menunjukkan antusiasme masyarakat terhadap mutu pendidikan yang ditawarkan oleh sekolah ini.
+</p>
+            <h2 class="text-2xl font-semibold mb-4 text-blue-700">Daftar Siswa Berprestasi</h2>
+                <li>Andi Pratama - Juara 1 Olimpiade Matematika</li>
+                <li>Dewi Lestari - Juara 2 Lomba Pidato</li>
+                <li>Rizky Maulana - Atlet Bulutangkis</li>
+            </ul>
+        </section>
+
+        <section id="informasi" class="tab-content p-6">
+            <h2 class="text-2xl font-semibold mb-4 text-blue-700">Informasi Penting</h2>
+            <ul class="list-disc list-inside mb-4">
+                <li>Ujian Semester Genap: 15 - 20 Juli 2025</li>
+                <li>Libur Idul Adha: 17 Juni 2025</li>
+                <li>Ekstrakurikuler mulai Agustus</li>
+            </ul>
+        </section>
+
+        <section id="kontak" class="tab-content p-6">
+            <h2 class="text-2xl font-semibold mb-4 text-blue-700">Hubungi Kami</h2>
+            <p><strong>Alamat:</strong> Jl. Candi, Dk. Candi, Desa Sroyo, Kec. Jaten, Karanganyar</p>
+            <p><strong>Telepon:</strong> (0271) 826101</p>
+            <p><strong>Email:</strong> smpn02jaten@gmail.com</p>
+        </section>
+    </main>
+
+    <footer class="bg-blue-700 text-white p-4 mt-6 shadow-inner rounded-t-lg">
+        <div class="container mx-auto text-center">
+            <p class="mb-2">SMP Negeri 2 Jaten</p>
+            <p class="mb-2">Jl. Candi, Dk. Candi, Desa Sroyo, Kec. Jaten, Karanganyar</p>
+            <p class="mb-2">Tel: (0271) 826101 | Email: smpn02jaten@gmail.com</p>
+            <p>&copy; 2025 SMP Negeri 2 Jaten. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navItems = document.querySelectorAll('.nav-item');
+            const tabContents = document.querySelectorAll('.tab-content');
+
+            navItems.forEach(item => {
+                item.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    navItems.forEach(nav => nav.classList.remove('active'));
+                    tabContents.forEach(content => content.classList.remove('active'));
+
+                    e.target.classList.add('active');
+                    const targetId = e.target.dataset.target;
+                    document.getElementById(targetId).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
